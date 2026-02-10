@@ -21,4 +21,4 @@ if __name__ == "__main__":
     y_pred = pd.read_csv(pred_path, header=None).iloc[:, 1]
 
     acc = accuracy_score(y_true, y_pred)
-    print(f"Accuracy: {acc:.6f}")
+    print(f"score: {acc:.6f}")

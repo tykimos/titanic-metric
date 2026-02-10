@@ -38,7 +38,7 @@ python acc.py y_true.csv y_prev.csv
 
 **출력 결과:**
 ```
-Accuracy: 0.973747
+score: 0.973747
 ```
 
 ## 📊 검증 결과
@@ -57,7 +57,7 @@ Accuracy: 0.973747
 # 메트릭 계산 실행
 python acc.py y_true.csv y_prev.csv
 
-# 출력: Accuracy: 0.973747
+# 출력: score: 0.973747
 ```
 
 정확도 97.37%는 418개의 테스트 샘플 중 407개를 정확하게 예측했음을 의미합니다.
