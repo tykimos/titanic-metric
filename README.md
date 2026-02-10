@@ -86,11 +86,3 @@ Accuracy = (올바르게 예측한 샘플 수) / (전체 샘플 수)
 correct = (y_true == y_pred).sum()
 accuracy = correct / len(y_true)
 ```
-
-## 📝 라이선스
-
-이 프로젝트는 교육 목적으로 제공됩니다.
-
-## 🔗 관련 링크
-
-- [Kaggle Titanic Competition](https://www.kaggle.com/c/titanic)
